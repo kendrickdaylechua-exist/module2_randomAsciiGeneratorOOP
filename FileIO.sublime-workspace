@@ -1,0 +1,261 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"Ra",
+				"Random2dASCII"
+			],
+			[
+				"h",
+				"h2"
+			],
+			[
+				"s",
+				"strong"
+			],
+			[
+				"ToDo",
+				"ToDoList"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/C/Users/User/Desktop/Exist/Module2/exercise/Element.java",
+		"/C/Users/User/Desktop/Exist/Module2/WriteCSV.java",
+		"/C/Users/User/Desktop/Exist/Module2/exercise/AsciiTable.java",
+		"/C/Users/User/Desktop/Exist/Module2/exercise/Scratch.java",
+		"/C/Users/User/Desktop/Exist/Module2/Main.java",
+		"/C/Users/User/Desktop/Exist/Module2/Pig.java",
+		"/C/Users/User/Desktop/Exist/Module2/Animal.java",
+		"/C/Users/User/Desktop/Exist/Module 2/Animal.java",
+		"/C/Users/User/Desktop/Exist/Module 2/Main.java",
+		"/C/Users/User/Desktop/Random2dAscii.java",
+		"/C/Users/User/Desktop/Animal.java",
+		"/C/Users/User/Downloads/SOLUTION-Merge_Sort.py",
+		"/C/Users/User/Downloads/SOLUTION-LL-Remove.py",
+		"/C/Users/User/Downloads/SOLUTION-LL-Pop.py",
+		"/D/User/Documents/DLSU Consolidated Documents/PAST COURSES/LBYCPA1/Project/Project.py",
+		"/C/Users/User/Downloads/SOLUTION-LL-Pop_First.py",
+		"/C/Users/User/Downloads/SOLUTION-Quick_Sort.py",
+		"/C/Users/User/Desktop/pythonPlayground/pythonPlayground.py",
+		"/C/Users/User/anaconda3/Lib/site-packages/torch/utils/tensorboard/_pytorch_graph.py",
+		"/C/Users/User/Desktop/DLSU Academic Files/LBYCPF3/Lab Activity 8 - Object Tracking/sort.py",
+		"/C/Users/User/Desktop/elga.html",
+		"/C/Users/User/Desktop/elga",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/templates/about.html",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/templates/base.html",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/static/css/style.css",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/templates/home.html",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/views.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/ToDoList/settings.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/db.sqlite3",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/ToDoList/asgi.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/ToDoList/wsgi.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/ToDoList/urls.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_list/migrations/0002_rename_todolist_list.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/manage.py",
+		"/C/Users/User/Desktop/django-todo-list/db.sqlite3",
+		"/C/Users/User/Desktop/django-todo-list/static/css/style.css",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/templates/edit.html",
+		"/C/Users/User/Desktop/django-todo-list/todo_list/migrations/0001_initial.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/urls.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/forms.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_list/views.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_list/tests.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/tests.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/models.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_list/models.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/apps.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/admin.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_list/apps.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_list/admin.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_app/__init__.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/ToDoList/__init__.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_list/__init__.py",
+		"/C/Users/User/Desktop/LBYCPG2_Project/ToDoList/todo/__init__.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_app/settings.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_app/urls.py",
+		"/C/Users/User/Desktop/django-todo-list/todo_app/wsgi.py",
+		"/C/Users/User/django_project/users/models.py",
+		"/C/Users/User/django_project/blog/templates/blog/base.html",
+		"/C/Users/User/django_project/blog/templates/users/login.html",
+		"/C/Users/User/django_project/django_project/urls.py",
+		"/C/Users/User/django_project/users/views.py",
+		"/C/Users/User/django_project/blog/models.py",
+		"/C/Users/User/django_project/blog/templates/users/register.html",
+		"/C/Users/User/django_project/django_project/settings.py",
+		"/C/Users/User/django_project/blog/templates/users/registers.html",
+		"/C/Users/User/django_project/blog/templates/blog/home.html",
+		"/C/Users/User/django_project/blog/views.py",
+		"/C/Users/User/django_project/blog/templates/blog/about.html",
+		"/C/Users/User/django_project/blog/static/blog/main.css",
+		"/C/Users/User/django_project/django_project/wsgi.py",
+		"/C/Users/User/django_project/blog/migrations/0001_initial.py",
+		"/C/Users/User/django_project/blog/urls.py",
+		"/C/Users/User/Desktop/django_project/django_project/settings.py",
+		"/D/New folder/banktester.py",
+		"/D/Desktop/DLSU Assignments/PAST COURSES/LBYCPA1/Module 4/Karel Pyramid/Pyramid.py",
+		"/D/Desktop/DLSU Assignments/LBYCPA1/Module 5/Karel Hour Glass.py",
+		"/D/Desktop/DLSU Assignments/LBYCPA1/Module 3/staircase.py",
+		"/D/Desktop/DLSU Assignments/LBYCPA1/Module 1/Karel_Initial.py",
+		"/D/Desktop/DLSU Assignments/LBYCPA1/Module 3/staircase test.py"
+	],
+	"find":
+	{
+		"height": 50.0
+	},
+	"find_in_files":
+	{
+		"height": 146.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 50.0
+	},
+	"input":
+	{
+		"height": 54.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "FileIO.sublime-project",
+	"replace":
+	{
+		"height": 96.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 202.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
